@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNAzureNetflix", "FNAzureNetflix.csproj", "{240D4725-DD9C-7362-4A06-40B4638233BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{240D4725-DD9C-7362-4A06-40B4638233BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{240D4725-DD9C-7362-4A06-40B4638233BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{240D4725-DD9C-7362-4A06-40B4638233BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{240D4725-DD9C-7362-4A06-40B4638233BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12E2EED4-5F6F-4DDA-8025-0ABDEDFEDD3E}
+	EndGlobalSection
+EndGlobal
